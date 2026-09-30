@@ -1311,8 +1311,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21904a023d521054ab4aea9605baafdb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelMenuGenerator
-  levelCount: 14
-  completedLevelCount: 10
+  levelCount: 21
+  completedLevelCount: 11
   buttonPrefab: {fileID: 3010188923841632346, guid: 454a06f30994abd41af5129f7ede2d60, type: 3}
   rutPanel: {fileID: 626507546}
 --- !u!1 &907968608
